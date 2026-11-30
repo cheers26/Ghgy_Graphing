@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "render_fingerprint": "f36bdef0c86027ab81c60bc9865de063309532c162552a11a8294778f2a9028d",
+  "data_snapshot_hash": "f79ebbb122e489179808d820a85104b1fcf1e2a3ef0789197d901e26c7ce5508",
+  "renderer_version": "plotly-canonical-v3-adjustable-date-axis",
+  "logical_canvas": {
+    "width": 1550,
+    "height": 700,
+    "ratio": "15.5:7"
+  },
+  "canonical_config_hash": "435f1363eaf775601f8b8d0996e7e4779e5337404900e56ec7ce051e8e0c042b",
+  "data_mode": "latest_at_package_build",
+  "latest_summary": {
+    "PI-4377BEC889732B5A8355": {
+      "latest_date": "2026-11-26",
+      "latest_value": 6.35
+    },
+    "PI-8BCE3B50B3B7CFB3B0B9": {
+      "latest_date": "2026-11-27",
+      "latest_value": 850.0
+    }
+  },
+  "assets": {
+    "html": {
+      "file": "render-f36bdef0c86027ab81c60bc9865de063309532c162552a11a8294778f2a9028d.html",
+      "sha256": "95284d260026ee8e07d93dec8f3e3ea2ed3acf9db752ce21a9d846858fcb99f8"
+    },
+    "png": {
+      "file": "f36bdef0c86027ab81c60bc9865de063309532c162552a11a8294778f2a9028d.png",
+      "sha256": "58337facc35a298dc00f666de28c78fc800a3450218263f8dbc67359ece27d38"
+    },
+    "svg": {
+      "file": "f36bdef0c86027ab81c60bc9865de063309532c162552a11a8294778f2a9028d.svg",
+      "sha256": "67ea40bf0943f4b259e36ef44aa4e0c5b45cd7d18aebe4ddff143596787683df"
+    },
+    "config": {
+      "file": "f36bdef0c86027ab81c60bc9865de063309532c162552a11a8294778f2a9028d.config.json",
+      "sha256": "4cd107e0cc4f4ca489b800cd562f2b1cf39fe5e4629f55a81b58774591e1b4e9"
+    }
+  }
+}
